@@ -1,0 +1,42 @@
+@import url('https://rsms.me/inter/inter.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+  }
+
+  #root {
+    height: 100vh;
+  }
+}
+
+@layer components {
+  .message-bubble {
+    @apply rounded-lg px-3 py-2 text-sm;
+    min-width: 80px;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+  }
+  
+  .message-own {
+    @apply bg-accent text-accent-foreground;
+  }
+  
+  .message-other {
+    @apply bg-muted text-foreground;
+  }
+}
